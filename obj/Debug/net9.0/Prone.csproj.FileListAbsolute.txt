@@ -1,0 +1,14 @@
+C:\Users\ivanf\Desktop\C# T4\Prone\bin\Debug\net9.0\Prone.exe
+C:\Users\ivanf\Desktop\C# T4\Prone\bin\Debug\net9.0\Prone.deps.json
+C:\Users\ivanf\Desktop\C# T4\Prone\bin\Debug\net9.0\Prone.runtimeconfig.json
+C:\Users\ivanf\Desktop\C# T4\Prone\bin\Debug\net9.0\Prone.dll
+C:\Users\ivanf\Desktop\C# T4\Prone\bin\Debug\net9.0\Prone.pdb
+C:\Users\ivanf\Desktop\C# T4\Prone\obj\Debug\net9.0\Prone.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ivanf\Desktop\C# T4\Prone\obj\Debug\net9.0\Prone.AssemblyInfoInputs.cache
+C:\Users\ivanf\Desktop\C# T4\Prone\obj\Debug\net9.0\Prone.AssemblyInfo.cs
+C:\Users\ivanf\Desktop\C# T4\Prone\obj\Debug\net9.0\Prone.csproj.CoreCompileInputs.cache
+C:\Users\ivanf\Desktop\C# T4\Prone\obj\Debug\net9.0\Prone.dll
+C:\Users\ivanf\Desktop\C# T4\Prone\obj\Debug\net9.0\refint\Prone.dll
+C:\Users\ivanf\Desktop\C# T4\Prone\obj\Debug\net9.0\Prone.pdb
+C:\Users\ivanf\Desktop\C# T4\Prone\obj\Debug\net9.0\Prone.genruntimeconfig.cache
+C:\Users\ivanf\Desktop\C# T4\Prone\obj\Debug\net9.0\ref\Prone.dll
